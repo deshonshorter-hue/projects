@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>My Projects</h1>
+</header>
+
+<nav>
+    <a href="index.html">About Me</a>
+    <a href="skills.html">My Skills</a>
+    <a href="projects.html">My Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+    <h2>Project Showcase</h2>
+
+    <section>
+        <h3>Project 1: Personal Website</h3>
+        <p>This website is one of my projects. I built it using simple HTML and CSS to practice structure, design, and accessibility.</p>
+    </section>
+
+    <section>
+        <h3>Project 2: Class Assignment</h3>
+        <p>in all of my classes I used AI to help organize ideas and improve the quality of my work.</p>
+    </section>
+
+    <section>
+        <h3>Project 3: Creative Work</h3>
+        <p>A personal project where I explored my creativity using digital tools, writing, or design was this final fopr mr.mohamed.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 [Deshon Shorter]. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
